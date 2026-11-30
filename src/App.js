@@ -3,7 +3,7 @@ import './App.css';
 function App() {
   return (
     <div className="App">
-      {/* <div className="landing min-h-screen">
+      <div className="landing min-h-screen">
         <div>
           <div className="left w-[50%]">
              
@@ -19,7 +19,7 @@ function App() {
         <div className="sec-1">
           <img src="logo192.png" alt="" width="200px"/>
         </div>
-      </div> */}
+      </div>
     </div>
   );
 }
